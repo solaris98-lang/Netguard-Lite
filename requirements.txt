@@ -1,0 +1,4 @@
+
+# NetGuard Lite
+# Python 3.9 or later
+# No third-party dependencies required.
